@@ -1,0 +1,34 @@
+{
+  "photos": [
+    {
+      "src": "./hot_1.jpg",
+      "category": "hot",
+      "caption": "Effortlessly unfair."
+    },
+    {
+      "src": "./cute_1.jpg",
+      "category": "cute",
+      "caption": "The smile that ruins my focus."
+    },
+    {
+      "src": "./candid_1.jpg",
+      "category": "candid",
+      "caption": "Unposed, still unbeatable."
+    },
+    {
+      "src": "./fav_1.jpg",
+      "category": "fav",
+      "caption": "Forever one of my favorite frames."
+    }
+  ],
+  "compliments": [
+    "You walk into a room and the whole vibe quietly shifts.",
+    "Your laugh is still one of the best sounds I know.",
+    "You don't have to try to be magnetic\u2014it's just your default.",
+    "Sharp mind, soft heart, undefeated combo.",
+    "The world genuinely feels brighter when you're in a good mood.",
+    "Never forget how rare your energy actually is.",
+    "You make ordinary days feel worth remembering.",
+    "Stay bold, stay soft, stay completely yourself."
+  ]
+}
